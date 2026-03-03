@@ -1,0 +1,14 @@
+.container {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 16px;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+.title {
+  margin: 0 0 16px;
+}
+
+.subtitle {
+  margin: 24px 0 12px;
+}
